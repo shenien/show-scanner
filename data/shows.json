@@ -1,25 +1,12 @@
 {
-  "lastScanned": "2026-12-13T05:36:53.866Z",
+  "lastScanned": "2026-12-14T05:04:16.655Z",
   "radiusMiles": 50,
   "origin": {
     "lat": 33.985,
     "lon": -118.4695,
     "label": "Venice, CA"
   },
-  "shows": [
-    {
-      "band": "Foo Fighters",
-      "date": "2026-12-12",
-      "time": "17:30:00",
-      "venue": "Kia Forum",
-      "city": "Inglewood",
-      "state": "CA",
-      "distanceMiles": 7.5,
-      "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_SOURCE",
-      "ticketUrl": "https://www.stubhub.com/find/s/?q=Foo%20Fighters%20Inglewood",
-      "sourceUrl": "https://www.ticketmaster.com/kroq-almost-acoustic-christmas-inglewood-california-12-12-2026/event/0900655BD381EF41"
-    }
-  ],
+  "shows": [],
   "bandsStatus": [
     {
       "name": "Incubus",
@@ -59,7 +46,7 @@
     {
       "name": "Foo Fighters",
       "found": true,
-      "eventCount": 1
+      "eventCount": 0
     },
     {
       "name": "Kygo",
