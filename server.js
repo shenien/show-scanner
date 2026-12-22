@@ -3,6 +3,7 @@ const fs = require("fs");
 const path = require("path");
 const { runScan } = require("./lib/scan");
 const { commitFile, configured: githubConfigured } = require("./lib/github");
+const { markFirstSeen, logScanResults } = require("./lib/log");
 
 const app = express();
 app.use(express.json());
@@ -76,7 +77,10 @@ app.post("/api/scan", async (req, res) => {
 
   lastScanTriggeredAt = now;
   try {
+    const prevShows = showsData?.shows ?? [];
     showsData = await runScan({ bands, apiKey });
+    markFirstSeen(prevShows, showsData.shows, showsData.lastScanned);
+    logScanResults(showsData, "scan-now");
     saveShows();
     res.json(showsData);
   } catch (err) {
@@ -86,4 +90,9 @@ app.post("/api/scan", async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Show Scanner listening on :${PORT}`));
+app.listen(PORT, () => {
+  console.log(`Show Scanner listening on :${PORT}`);
+  // The daily scan commits its results, which redeploys the app, so logging
+  // the loaded results at startup puts every daily scan into the Render logs.
+  logScanResults(showsData, "startup");
+});
