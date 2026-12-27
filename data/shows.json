@@ -1,12 +1,26 @@
 {
-  "lastScanned": "2026-12-26T18:51:49.617Z",
+  "lastScanned": "2026-12-27T18:52:23.819Z",
   "radiusMiles": 50,
   "origin": {
     "lat": 33.985,
     "lon": -118.4695,
     "label": "Venice, CA"
   },
-  "shows": [],
+  "shows": [
+    {
+      "band": "Foo Fighters",
+      "date": "2027-08-22",
+      "time": null,
+      "venue": "UNIQLO Field at Dodger Stadium",
+      "city": "Los Angeles",
+      "state": "CA",
+      "distanceMiles": 14.3,
+      "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_SOURCE",
+      "ticketUrl": "https://www.stubhub.com/find/s/?q=Foo%20Fighters%20Los%20Angeles",
+      "sourceUrl": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUbb",
+      "firstSeen": "2026-12-27T18:52:23.819Z"
+    }
+  ],
   "bandsStatus": [
     {
       "name": "Incubus",
@@ -46,7 +60,7 @@
     {
       "name": "Foo Fighters",
       "found": true,
-      "eventCount": 0
+      "eventCount": 1
     },
     {
       "name": "Kygo",
